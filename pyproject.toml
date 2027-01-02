@@ -4,7 +4,7 @@ name = "ha-pigpio-integration"
 # custom_components/pigpio/manifest.json, written by the release job.
 version = "0.0.0"
 description = "Home Assistant custom integration for remote Raspberry Pi GPIO via pigpio"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "pigpio>=1.78",
 ]
